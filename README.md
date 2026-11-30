@@ -167,9 +167,7 @@ local file's folder or your home folder.
 
 ## 🤝 Contributing
 
-Contributions are welcome! Open an issue, suggest a feature, or send a focused
-pull request. See the [development guide](docs/development.md) for setup,
-checks, and release preparation.
+See the [contribution guidelines](https://github.com/powerline-dev/codex-powerline-vscode/blob/main/CONTRIBUTING.md) for how to get involved.
 
 ## Author and acknowledgments
 
